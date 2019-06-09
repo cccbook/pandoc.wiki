@@ -2,4 +2,5 @@
 
 需搭配 pandoc-citeproc 與 pandoc-crossref
 
-* https://github.com/lierdakil/pandoc-crossref/releases/tag/v0.3.4.1
+* http://lierdakil.github.io/pandoc-crossref/
+    * https://github.com/lierdakil/pandoc-crossref/releases/tag/v0.3.4.1
