@@ -1,3 +1,17 @@
+# 用 pandoc 寫論文
+
+終於可以用 markdown 寫論文了 ... 
+
+https://git-journal.github.io/OpenSource/submit/GitJournal.html
+
+雖然只是使用 pandoc 工具，但是卻整合了 markdown, yaml, csl, citeproc, crossref, css, html, mathjax, .... 
+
+感覺就像一路打怪升級，終於打到 boss 了 ...
+
+
+
+## 未整理
+
 * https://github.com/git-journal/OpenSource
 
 需搭配 pandoc-citeproc 與 pandoc-crossref
