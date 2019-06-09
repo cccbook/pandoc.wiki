@@ -1,0 +1,3 @@
+* https://github.com/tajmone/pandoc-goodies/tree/master/templates/html5/github
+
+
