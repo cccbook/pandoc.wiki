@@ -1,5 +1,7 @@
 # 用 pandoc 寫論文
 
+* [Boilerplating Pandoc for Academic Writing](https://www.soimort.org/notes/161117/)
+
 終於可以用 markdown 寫論文了 ... 
 
 https://git-journal.github.io/OpenSource/submit/GitJournal.html
