@@ -31,7 +31,7 @@ include-before: |
   \ccsdesc[500]{Applied computing~Education}
 
   \keywords{gamification, education, software design, UML}
-  ```
+
 ```
 
 ## 筆記
