@@ -4,6 +4,15 @@
 * [Boilerplating Pandoc for Academic Writing](https://www.soimort.org/notes/161117/)
 * [How to use Pandoc to produce a research paper](https://opensource.com/article/18/9/pandoc-research-paper)
 
+注意其中 yaml 可以用這種寫法
+
+```yaml
+include-before: |
+  ```{=latex}
+  \copyrightyear{2018}
+  \acmYear{2018}
+...
+```
 
 ## 筆記
 終於可以用 markdown 寫論文了 ... 
